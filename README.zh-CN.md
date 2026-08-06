@@ -4,6 +4,8 @@ Exports detection/segment/pose/obb model with optimization for RKNN, please refe
 
 关于如何导出适配 RKNPU 分割/检测/姿态/旋转框 模型，请参考 [RKOPT_README.zh-CN.md](RKOPT_README.zh-CN.md)，该优化只在导出模型时生效，训练代码按照原仓库的指引即可。
 
+> 📖 环境搭建从零开始？参考 [SETUP_GUIDE.md](SETUP_GUIDE.md)（含依赖安装、版本兼容性、常见问题）。
+
 ---
 
 <div align="center">

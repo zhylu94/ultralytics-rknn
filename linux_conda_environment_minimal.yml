@@ -1,0 +1,6 @@
+name: toolkit2
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+prefix: /home/luzhenyu/miniconda3/envs/toolkit2
